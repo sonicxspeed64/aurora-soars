@@ -151,33 +151,23 @@ var totyspeed = nceil(yspeed + objGlobal.camyspeed);
 
 step_msg(string(totyspeed))
 
-if totyspeed < 0
-{
+if totyspeed > 0
+y = floor(y)
+else
 y = ceil(y)
 
-for (k = 0; k > totyspeed; k --)
-if place_meeting(x,y+k,objSolid)
+for (k = abs(totyspeed); k > 0; k --)
+if !place_meeting(x,y+sign(totyspeed)*k,objSolid)
 {
-y += k + 1
-break;
-}
-}
-else
-{
-y = floor(y)
-
-for (k = totyspeed; k > 0; k --)
-if !place_meeting(x,y+k,objSolid)
-{
-y += k
+y += k * sign(totyspeed)
 break;
 }
 
-}
 
 
 
 yspeed = 0
+y -= objGlobal.camyspeed
 totspeed = point_distance(0,0,xspeed,0)
 
 if xspeed = 0
