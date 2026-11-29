@@ -44,6 +44,7 @@
     {"id":{"name":"draw_hud","path":"scripts/draw_hud/draw_hud.yy",},},
     {"id":{"name":"play_sfx","path":"scripts/play_sfx/play_sfx.yy",},},
     {"id":{"name":"scrInputPress","path":"scripts/scrInputPress/scrInputPress.yy",},},
+    {"id":{"name":"scrNegRounding","path":"scripts/scrNegRounding/scrNegRounding.yy",},},
     {"id":{"name":"step_msg","path":"scripts/step_msg/step_msg.yy",},},
     {"id":{"name":"mscRuleTheWorld","path":"sounds/mscRuleTheWorld/mscRuleTheWorld.yy",},},
     {"id":{"name":"sndBoost","path":"sounds/sndBoost/sndBoost.yy",},},

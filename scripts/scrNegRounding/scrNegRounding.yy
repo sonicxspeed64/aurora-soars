@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scrNegRounding",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scrNegRounding",
+  "parent":{
+    "name":"foldScripts",
+    "path":"folders/foldScripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

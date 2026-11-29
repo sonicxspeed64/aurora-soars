@@ -117,14 +117,15 @@ playable = true
 }
 }
 
-if place_meeting(x+ceil(xspeed),y,objSolid)
+if place_meeting(x+nceil(xspeed),y,objSolid)
 {
-xspeed = ceil(xspeed)
+
+xspeed = nceil(xspeed)
 
 if xspeed > 0
-x = floor(x)
+x = nfloor(x)
 else
-x = ceil(x)
+x = nceil(x)
 
 for (k = abs(xspeed); k >= 0; k --)
 if !place_meeting(x+sign(xspeed)*k,y,objSolid)
@@ -144,9 +145,9 @@ trail = 0
 }
 }
 
-if place_meeting(x,y+ceil(yspeed+objGlobal.camyspeed),objSolid)
+if place_meeting(x,y+nceil(yspeed+objGlobal.camyspeed),objSolid)
 {
-var totyspeed = ceil(yspeed + objGlobal.camyspeed);
+var totyspeed = nceil(yspeed + objGlobal.camyspeed);
 
 step_msg(string(totyspeed))
 
@@ -163,7 +164,7 @@ break;
 }
 else
 {
-//y = floor(y)
+y = floor(y)
 
 for (k = totyspeed; k > 0; k --)
 if !place_meeting(x,y+k,objSolid)
