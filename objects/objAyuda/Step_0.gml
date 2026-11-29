@@ -76,9 +76,9 @@ totspeed = 0
 }
 else
 {
-if totspeed < 1
+if totspeed <= 1-0.0625
 totspeed += 0.125
-else if totspeed > 1
+else if totspeed >= 1+0.0625
 totspeed -= 0.125
 else
 totspeed = 1
@@ -126,12 +126,13 @@ x = floor(x)
 else
 x = ceil(x)
 
-for (k = abs(xspeed); k > 0; k --)
+for (k = abs(xspeed); k >= 0; k --)
 if !place_meeting(x+sign(xspeed)*k,y,objSolid)
 {
 x += sign(xspeed)*k
 break;
 }
+
 xspeed = 0
 totspeed = point_distance(0,0,0,yspeed)
 
@@ -144,24 +145,46 @@ trail = 0
 }
 
 if place_meeting(x,y+ceil(yspeed+objGlobal.camyspeed),objSolid)
-and 5=4
 {
 var totyspeed = ceil(yspeed + objGlobal.camyspeed);
 
-if totyspeed > 0
-y = floor(y)
-else
-y = floor(y)//ceil(y)
+step_msg(string(totyspeed))
 
-for (k = abs(totyspeed); k > 0; k --)
-if !place_meeting(x,y+k,objSolid)
+if totyspeed < 0
 {
-y += k * sign(totyspeed)
+y = ceil(y)
+
+for (k = 0; k > totyspeed; k --)
+if place_meeting(x,y+k,objSolid)
+{
+y += k + 1
 break;
 }
+}
+else
+{
+//y = floor(y)
+
+for (k = totyspeed; k > 0; k --)
+if !place_meeting(x,y+k,objSolid)
+{
+y += k
+break;
+}
+
+}
+
+
+
 yspeed = 0
-y -= objGlobal.camyspeed
 totspeed = point_distance(0,0,xspeed,0)
+
+if xspeed = 0
+{
+boost -= boosting * 2
+boosting = 0
+trail = 0
+}
 }
 
 x += xspeed

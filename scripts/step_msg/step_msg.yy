@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"step_msg",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"step_msg",
+  "parent":{
+    "name":"foldScripts",
+    "path":"folders/foldScripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
