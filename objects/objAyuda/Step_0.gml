@@ -149,8 +149,6 @@ if place_meeting(x,y+nceil(yspeed+objGlobal.camyspeed),objSolid)
 {
 var totyspeed = nceil(yspeed + objGlobal.camyspeed);
 
-step_msg(string(totyspeed))
-
 if totyspeed > 0
 y = floor(y)
 else

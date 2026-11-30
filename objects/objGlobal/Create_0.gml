@@ -4,8 +4,8 @@ gradi = c_black
 bgcol = c_white
 if room = rmLevel1
 {
-bgcol = #D8B8F8//#E45C10
-gradi = #D800CC//#FCA044
+bgcol = #E45C10
+gradi = #FCA044
 }
 
 instance_create_layer(0,0,"Instances",objInputs)

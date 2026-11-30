@@ -10,6 +10,11 @@ objGlobal.camyspeed = 0
 mode = 1
 phase ++
 }
+else
+{
+if objAyuda.y < flyto[phase] + 200
+objAyuda.y = flyto[phase] + 200
+}
 }
 else if mode = 1
 {
