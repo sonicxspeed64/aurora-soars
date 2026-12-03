@@ -1,5 +1,5 @@
 
-global.DEBUG = true
+global.DEBUG = false
 
 ini_open("Ayuda.Win")
 
@@ -30,5 +30,26 @@ window_center()
 }
 
 window_set_size(winw,winw*9/16)
+
+global.volume[0] = ini_read_real("Options","Music",1)
+global.volume[1] = ini_read_real("Options","SFX",1)
+
+audio_sound_gain(mscRuleTheWorld,global.volume[0],0)
+audio_sound_gain(mscAyudaLv1,global.volume[0]*0.8,0)
+
+audio_sound_gain(sndMegaStaraptor,global.volume[1],0)
+audio_sound_gain(sndDramaticJump,global.volume[1],0)
+audio_sound_gain(sndCounterKick,global.volume[1],0)
+audio_sound_gain(sndBoost,global.volume[1],0)
+audio_sound_gain(sndHurt,global.volume[1],0)
+audio_sound_gain(sndPoof,global.volume[1],0)
+audio_sound_gain(sndBeep,global.volume[1],0)
+
+
+if ini_read_real("Options","Full Screen",1)
+{
+window_enable_borderless_fullscreen(true)
+window_set_fullscreen(true)
+}
 
 ini_close()

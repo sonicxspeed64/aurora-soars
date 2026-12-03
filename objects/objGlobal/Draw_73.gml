@@ -35,7 +35,7 @@ for (k = 1; k < 3; k ++)
 draw_sprite(sprQuittersNeverProsper,k,13,camy+200+k*45)
 
 //right buttons
-draw_sprite_ext(sprHUDDpad,4 + (global.Kick>0),580,camy+240,1,1,0,c_white,1)
+draw_sprite_ext(sprHUDDpad,4 + (global.Kick>0),580,camy+240,1,1,0,c_black,1)
 
 if objAyuda.boost < 64 and !objAyuda.boosting
 draw_sprite_ext(sprHUDDpad,2,580,camy+120,1,1,0,#787878,1)

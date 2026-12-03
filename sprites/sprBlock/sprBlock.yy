@@ -19,7 +19,7 @@
   "height":20,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"f265f9b8-b813-4ef1-9e09-605fda8f8cb7","blendMode":0,"displayName":"default","isLocked":false,"name":"f265f9b8-b813-4ef1-9e09-605fda8f8cb7","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"0fb97134-d34b-4cc7-afa2-54e67f675458","blendMode":0,"displayName":"pasteLayer","isLocked":false,"name":"0fb97134-d34b-4cc7-afa2-54e67f675458","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sprBlock",
   "nineSlice":null,

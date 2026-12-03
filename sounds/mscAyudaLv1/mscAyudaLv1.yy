@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mscAyudaLv1",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":124.01882,
+  "exportDir":"",
+  "name":"mscAyudaLv1",
+  "parent":{
+    "name":"foldsndMusic",
+    "path":"folders/foldSounds/foldsndMusic.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mscAyudaLv1.ogg",
+  "volume":1.0,
+}

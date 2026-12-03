@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"sndMegaStaraptor",
   "parent":{
-    "name":"foldsndFX",
-    "path":"folders/foldSounds/foldsndFX.yy",
+    "name":"foldsndfxstolen",
+    "path":"folders/foldSounds/foldsndFX/foldsndfxstolen.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

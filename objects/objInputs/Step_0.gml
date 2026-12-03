@@ -14,13 +14,13 @@ room_restart()
 }
 
 if keyboard_check(vk_shift)
-room_speed = 300
+game_set_speed(300, gamespeed_fps)
 else if keyboard_check(vk_numpad2) or keyboard_check(vk_backspace)
 {
-room_speed = 10
+game_set_speed(10, gamespeed_fps)
 if keyboard_check(190) //dot
-room_speed = 3
+game_set_speed(3, gamespeed_fps)
 }
 else
-room_speed = 60
+game_set_speed(60, gamespeed_fps)
 }
