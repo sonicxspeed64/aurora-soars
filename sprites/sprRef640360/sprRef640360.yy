@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"foldSprites",
-    "path":"folders/foldSprites.yy",
+    "name":"foldsprLevelElements",
+    "path":"folders/foldSprites/foldsprLevelElements.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

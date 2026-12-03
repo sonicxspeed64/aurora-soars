@@ -14,6 +14,11 @@ else
 {
 if objAyuda.y < flyto[phase] + 200
 objAyuda.y = flyto[phase] + 200
+
+if global.step % 64 = 0 and (phase = 2 or phase = 4)
+{
+instance_create_depth(objAyuda.x+irandom(10)-20,objGlobal.realviewy-10,0,objEgg)
+}
 }
 }
 else if mode = 1

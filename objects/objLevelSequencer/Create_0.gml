@@ -13,6 +13,9 @@ flyto[k] = 0 //y value to fly to
 if room = rmLevel1
 {
 flyto[0] = 2160
-flyto[1] = 1860
-flyto[2] = 1080
+	flyto[1] = 1860
+flyto[2] = 1440
+	flyto[3] = 1140
+flyto[4] = 384
+	flyto[5] = 0
 }

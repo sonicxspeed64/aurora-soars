@@ -11,6 +11,7 @@
     {"name":"foldsprLevelElements","order":1,"path":"folders/foldSprites/foldsprLevelElements.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"objEgg","order":7,"path":"objects/objEgg/objEgg.yy",},
     {"name":"objGlobal","order":1,"path":"objects/objGlobal/objGlobal.yy",},
     {"name":"objInputs","order":3,"path":"objects/objInputs/objInputs.yy",},
     {"name":"objLevelSequencer","order":5,"path":"objects/objLevelSequencer/objLevelSequencer.yy",},
@@ -36,8 +37,9 @@
     {"name":"sprDreamWings","order":1,"path":"sprites/sprDreamWings/sprDreamWings.yy",},
     {"name":"sprHUDDpad","order":1,"path":"sprites/sprHUDDpad/sprHUDDpad.yy",},
     {"name":"sprIntroOwl","order":7,"path":"sprites/sprIntroOwl/sprIntroOwl.yy",},
+    {"name":"Sprite15","order":8,"path":"sprites/Sprite15/Sprite15.yy",},
     {"name":"sprProf","order":6,"path":"sprites/sprProf/sprProf.yy",},
     {"name":"sprQuittersNeverProsper","order":2,"path":"sprites/sprQuittersNeverProsper/sprQuittersNeverProsper.yy",},
-    {"name":"sprRef640360","order":3,"path":"sprites/sprRef640360/sprRef640360.yy",},
+    {"name":"sprRef640360","order":11,"path":"sprites/sprRef640360/sprRef640360.yy",},
   ],
 }

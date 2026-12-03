@@ -13,10 +13,18 @@ dir = point_direction(0,0,xspeed,-yspeed)
 xspeed = dcos(dir) * totspeed
 yspeed = dsin(dir) * totspeed
 
+if place_meeting(x,y,objOuchies)
+{
+boost --
+boosting -= 0.5
+}
+else
+{
 boost -= 2
 boosting --
+}
 
-if boosting = 0
+if boosting <= 0
 {
 //back to default speeds
 trail = 0
@@ -123,6 +131,7 @@ visible = true
 }
 
 if place_meeting(x+xspeed,y+yspeed,objOuchies) and boosting = 0
+and damaged > -64
 {
 hurt = true
 visible = true
@@ -130,6 +139,23 @@ play_sfx(sndHurt)
 xspeed *= -1
 yspeed *= -1
 damaged = 10
+}
+else if place_meeting(x+xspeed,y+yspeed,objEgg)
+{
+with instance_place(x+xspeed,y+yspeed,objEgg)
+{
+effect_create_depth(-300,ef_smoke,x,y,1,c_dkgrey)
+instance_destroy()
+}
+if boosting = 0
+{
+hurt = true
+visible = true
+play_sfx(sndHurt)
+xspeed = 0
+yspeed = 3
+damaged = 10
+}
 }
 }
 }
