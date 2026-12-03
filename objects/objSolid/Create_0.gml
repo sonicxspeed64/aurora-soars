@@ -1,0 +1,1 @@
+image_blend = #a4e4fc

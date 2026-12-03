@@ -38,6 +38,7 @@
     {"id":{"name":"objInputs","path":"objects/objInputs/objInputs.yy",},},
     {"id":{"name":"objLevelSequencer","path":"objects/objLevelSequencer/objLevelSequencer.yy",},},
     {"id":{"name":"objMenu","path":"objects/objMenu/objMenu.yy",},},
+    {"id":{"name":"objOuchies","path":"objects/objOuchies/objOuchies.yy",},},
     {"id":{"name":"objSolid","path":"objects/objSolid/objSolid.yy",},},
     {"id":{"name":"rmLevel1","path":"rooms/rmLevel1/rmLevel1.yy",},},
     {"id":{"name":"rmMenu","path":"rooms/rmMenu/rmMenu.yy",},},

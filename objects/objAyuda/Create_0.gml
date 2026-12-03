@@ -22,3 +22,6 @@ trail = 0
 introtime = 64
 
 image_speed = 0
+
+damaged = 0
+hurt = false

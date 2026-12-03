@@ -22,6 +22,16 @@ if boosting = 0
 trail = 0
 }
 }
+else if hurt
+{
+if damaged > 0
+damaged --
+else
+{
+hurt = false
+damaged = -123
+}
+}
 else
 {
 if global.Right > global.Left and !place_meeting(x+1,y,objSolid)
@@ -102,6 +112,25 @@ yspeed = -dsin(dir) * totspeed
 
 if boost < 256
 boost += 0.125
+
+if damaged < 0
+{
+damaged ++
+visible = damaged % 4 != 0
+
+if damaged = 0
+visible = true
+}
+
+if place_meeting(x+xspeed,y+yspeed,objOuchies) and boosting = 0
+{
+hurt = true
+visible = true
+play_sfx(sndHurt)
+xspeed *= -1
+yspeed *= -1
+damaged = 10
+}
 }
 }
 else
